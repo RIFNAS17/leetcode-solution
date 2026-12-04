@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/RIFNAS17/leetcode-solution/tree/master/0073-set-matrix-zeroes) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/RIFNAS17/leetcode-solution/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0139-word-break](https://github.com/RIFNAS17/leetcode-solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/RIFNAS17/leetcode-solution/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/RIFNAS17/leetcode-solution/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/RIFNAS17/leetcode-solution/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/RIFNAS17/leetcode-solution/tree/master/0169-majority-element) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/RIFNAS17/leetcode-solution/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/RIFNAS17/leetcode-solution/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/RIFNAS17/leetcode-solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/RIFNAS17/leetcode-solution/tree/master/0140-word-break-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/RIFNAS17/leetcode-solution/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/RIFNAS17/leetcode-solution/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/RIFNAS17/leetcode-solution/tree/master/0171-excel-sheet-column-number) |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/RIFNAS17/leetcode-solution/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RIFNAS17/leetcode-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/RIFNAS17/leetcode-solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/RIFNAS17/leetcode-solution/tree/master/0140-word-break-ii) |
 | [0279-perfect-squares](https://github.com/RIFNAS17/leetcode-solution/tree/master/0279-perfect-squares) |
 | [0392-is-subsequence](https://github.com/RIFNAS17/leetcode-solution/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/RIFNAS17/leetcode-solution/tree/master/0509-fibonacci-number) |
@@ -276,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/RIFNAS17/leetcode-solution/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/RIFNAS17/leetcode-solution/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/RIFNAS17/leetcode-solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/RIFNAS17/leetcode-solution/tree/master/0140-word-break-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RIFNAS17/leetcode-solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/RIFNAS17/leetcode-solution/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RIFNAS17/leetcode-solution/tree/master/0215-kth-largest-element-in-an-array) |
@@ -338,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/RIFNAS17/leetcode-solution/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/RIFNAS17/leetcode-solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/RIFNAS17/leetcode-solution/tree/master/0140-word-break-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -427,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0089-gray-code](https://github.com/RIFNAS17/leetcode-solution/tree/master/0089-gray-code) |
 | [0093-restore-ip-addresses](https://github.com/RIFNAS17/leetcode-solution/tree/master/0093-restore-ip-addresses) |
 | [0095-unique-binary-search-trees-ii](https://github.com/RIFNAS17/leetcode-solution/tree/master/0095-unique-binary-search-trees-ii) |
+| [0140-word-break-ii](https://github.com/RIFNAS17/leetcode-solution/tree/master/0140-word-break-ii) |
 | [0401-binary-watch](https://github.com/RIFNAS17/leetcode-solution/tree/master/0401-binary-watch) |
 ## Matrix
 |  |
@@ -471,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/RIFNAS17/leetcode-solution/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/RIFNAS17/leetcode-solution/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/RIFNAS17/leetcode-solution/tree/master/0140-word-break-ii) |
 | [0509-fibonacci-number](https://github.com/RIFNAS17/leetcode-solution/tree/master/0509-fibonacci-number) |
 ## Depth-First Search
 |  |
