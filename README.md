@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0405-convert-a-number-to-hexadecimal](https://github.com/RIFNAS17/leetcode-solution/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/RIFNAS17/leetcode-solution/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/RIFNAS17/leetcode-solution/tree/master/0412-fizz-buzz) |
+| [0420-strong-password-checker](https://github.com/RIFNAS17/leetcode-solution/tree/master/0420-strong-password-checker) |
 | [0551-student-attendance-record-i](https://github.com/RIFNAS17/leetcode-solution/tree/master/0551-student-attendance-record-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/RIFNAS17/leetcode-solution/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0657-robot-return-to-origin](https://github.com/RIFNAS17/leetcode-solution/tree/master/0657-robot-return-to-origin) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/RIFNAS17/leetcode-solution/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/RIFNAS17/leetcode-solution/tree/master/0135-candy) |
 | [0409-longest-palindrome](https://github.com/RIFNAS17/leetcode-solution/tree/master/0409-longest-palindrome) |
+| [0420-strong-password-checker](https://github.com/RIFNAS17/leetcode-solution/tree/master/0420-strong-password-checker) |
 | [0561-array-partition](https://github.com/RIFNAS17/leetcode-solution/tree/master/0561-array-partition) |
 | [0680-valid-palindrome-ii](https://github.com/RIFNAS17/leetcode-solution/tree/master/0680-valid-palindrome-ii) |
 | [0781-rabbits-in-forest](https://github.com/RIFNAS17/leetcode-solution/tree/master/0781-rabbits-in-forest) |
@@ -730,6 +732,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/RIFNAS17/leetcode-solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/RIFNAS17/leetcode-solution/tree/master/0347-top-k-frequent-elements) |
 | [0407-trapping-rain-water-ii](https://github.com/RIFNAS17/leetcode-solution/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/RIFNAS17/leetcode-solution/tree/master/0420-strong-password-checker) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/RIFNAS17/leetcode-solution/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/RIFNAS17/leetcode-solution/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/RIFNAS17/leetcode-solution/tree/master/1514-path-with-maximum-probability) |
