@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/RIFNAS17/leetcode-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/RIFNAS17/leetcode-solution/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/RIFNAS17/leetcode-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/RIFNAS17/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/RIFNAS17/leetcode-solution/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/RIFNAS17/leetcode-solution/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/RIFNAS17/leetcode-solution/tree/master/0086-partition-list) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/RIFNAS17/leetcode-solution/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/RIFNAS17/leetcode-solution/tree/master/0010-regular-expression-matching) |
+| [0042-trapping-rain-water](https://github.com/RIFNAS17/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/RIFNAS17/leetcode-solution/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/RIFNAS17/leetcode-solution/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/RIFNAS17/leetcode-solution/tree/master/0064-minimum-path-sum) |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/RIFNAS17/leetcode-solution/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/RIFNAS17/leetcode-solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/RIFNAS17/leetcode-solution/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/RIFNAS17/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/RIFNAS17/leetcode-solution/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/RIFNAS17/leetcode-solution/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/RIFNAS17/leetcode-solution/tree/master/0049-group-anagrams) |
@@ -363,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/RIFNAS17/leetcode-solution/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/RIFNAS17/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/RIFNAS17/leetcode-solution/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/RIFNAS17/leetcode-solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/RIFNAS17/leetcode-solution/tree/master/0094-binary-tree-inorder-traversal) |
@@ -501,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/RIFNAS17/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/RIFNAS17/leetcode-solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/RIFNAS17/leetcode-solution/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Tree
