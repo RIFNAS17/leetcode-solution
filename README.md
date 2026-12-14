@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/RIFNAS17/leetcode-solution/tree/master/0509-fibonacci-number) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/RIFNAS17/leetcode-solution/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1510-stone-game-iv](https://github.com/RIFNAS17/leetcode-solution/tree/master/1510-stone-game-iv) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/RIFNAS17/leetcode-solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/RIFNAS17/leetcode-solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RIFNAS17/leetcode-solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/RIFNAS17/leetcode-solution/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/RIFNAS17/leetcode-solution/tree/master/1357-apply-discount-every-n-orders) |
 | [1514-path-with-maximum-probability](https://github.com/RIFNAS17/leetcode-solution/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/RIFNAS17/leetcode-solution/tree/master/1901-find-a-peak-element-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/RIFNAS17/leetcode-solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/RIFNAS17/leetcode-solution/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/RIFNAS17/leetcode-solution/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/RIFNAS17/leetcode-solution/tree/master/2301-match-substring-after-replacement) |
@@ -477,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/RIFNAS17/leetcode-solution/tree/master/0733-flood-fill) |
 | [1260-shift-2d-grid](https://github.com/RIFNAS17/leetcode-solution/tree/master/1260-shift-2d-grid) |
 | [1901-find-a-peak-element-ii](https://github.com/RIFNAS17/leetcode-solution/tree/master/1901-find-a-peak-element-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/RIFNAS17/leetcode-solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Combinatorics
 |  |
 | ------- |
